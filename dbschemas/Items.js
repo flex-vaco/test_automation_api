@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-import Tests from "./Tests";
+import Tests from "./Tests.js";
 
 const items = mongoose.Schema(
   {
@@ -16,7 +16,6 @@ const items = mongoose.Schema(
   { timestamps: true }
 );
 
-items.index(projectId);
 
 items.pre("remove", async function(next) {
   await Tests.deleteMany({itemId:this_id});

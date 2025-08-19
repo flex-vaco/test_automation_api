@@ -1,4 +1,4 @@
-import Items from "../dbschemas/Items";
+import Items from "../dbschemas/Items.js";
 
 export async function saveItemScanData(data) {
   const {itemId, element, hash, scannedAt} = data;

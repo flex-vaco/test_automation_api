@@ -1,7 +1,7 @@
 // routes/testRoutes.js
 import express from "express";
-import Test from "../models/Test.js";
-import TestRun from "../models/TestRun.js";
+import Test from "../dbschemas/Tests.js";
+import TestRun from "../dbschemas/TestRun.js";
 
 const router = express.Router();
 

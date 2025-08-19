@@ -1,8 +1,8 @@
 import express from "express";
-import Project from "../models/Project.js";
-import Item from "../models/Item.js";
-import Test from "../models/Test.js";
-import TestRun from "../models/TestRun.js";
+import Project from "../dbschemas/Projects.js";
+import Item from "../dbschemas/Items.js";
+import Test from "../dbschemas/Tests.js";
+import TestRun from "../dbschemas/TestRun.js";
 
 const router = express.Router();
 

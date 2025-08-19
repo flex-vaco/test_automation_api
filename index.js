@@ -1,7 +1,7 @@
 import express from 'express';
 import bodyParser from 'body-parser';
 import cors from 'cors';
-import { generateTest, extractTests, saveTestsFromFile } from './lib/testGenerator.js';
+import { generateTest, saveTestsFromFile } from './lib/testGenerator.js';
 import { runTest } from './lib/testRunner.js';
 import fs from 'fs';
 import path from 'path';

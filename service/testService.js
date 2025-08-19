@@ -1,4 +1,4 @@
-import Tests from "../dbschemas/Tests";
+import Tests from "../dbschemas/Tests.js";
 
 export async function saveGeneratedTestData(data) {
   const {itemId, testData, testCode} = data;

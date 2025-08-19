@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-import Items from "./Items";
+import Items from "./Items.js";
 
 const projectSchema = new mongoose.Schema(
   {

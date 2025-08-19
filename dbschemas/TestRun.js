@@ -8,7 +8,7 @@ const stepSchema = new mongoose.Schema({
 
 const testRunSchema = new mongoose.Schema(
   {
-    testId: { type: mongoose.Schema.Types.ObjectId, ref: "Test", required: true },
+    testId: { type: mongoose.Schema.Types.ObjectId, ref: "Tests", required: true },
     status: { type: String, enum: ["passed", "failed", "error"], required: true },
     results: {
       steps: [stepSchema],
@@ -20,5 +20,4 @@ const testRunSchema = new mongoose.Schema(
   { timestamps: true }
 );
 
-testRunSchema.index(testId);
 export default mongoose.model("TestRun", testRunSchema);
